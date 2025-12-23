@@ -17,7 +17,7 @@ interface OrderSummaryProps {
   orderId: string;
   isCheckingOut: boolean;
   onClose?: () => void;
-  handleCheckout: () => void;
+  onCheckout: () => void;
 }
 export function OrderSummary({
   cartItems,
@@ -27,7 +27,7 @@ export function OrderSummary({
   checkoutStatus,
   orderId,
   isCheckingOut,
-  handleCheckout
+  onCheckout
 }: OrderSummaryProps) {
   return (
     <div
@@ -111,7 +111,7 @@ export function OrderSummary({
             <button
               className='w-full bg-buymed text-white py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity cursor-pointer disabled:hover:opacity-100 disabled:bg-gray-400 disabled:cursor-not-allowed flex items-center justify-center gap-2'
               disabled={isCheckingOut || checkoutStatus === 'success'}
-              onClick={handleCheckout}
+              onClick={onCheckout}
             >
               {isCheckingOut ? (
                 <>

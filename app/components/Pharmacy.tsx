@@ -219,7 +219,7 @@ export default function Pharmacy() {
               checkoutStatus={checkoutStatus}
               orderId={orderId}
               onClose={() => setShowCart(false)}
-              handleCheckout={handleCheckout}
+              onCheckout={handleCheckout}
             />
           </div>
         </div>
@@ -239,7 +239,7 @@ export default function Pharmacy() {
             isCheckingOut={isCheckingOut}
             checkoutStatus={checkoutStatus}
             orderId={orderId}
-            handleCheckout={handleCheckout}
+            onCheckout={handleCheckout}
           />
         </div>
       )}
